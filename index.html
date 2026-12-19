@@ -18,9 +18,7 @@
     </header>
 
     <figure class="picture-slot">
-      <div class="picture-placeholder" role="img" aria-label="Placeholder image slot">
-        <span class="placeholder-label">Image Placeholder</span>
-      </div>
+      <img src="Daniel_Rosenfeld.jpg" alt="Daniel Rosenfeld (C418)">
     </figure>
 
     <section class="content">
@@ -35,7 +33,7 @@
     <section class="studio-section" aria-labelledby="studio-heading">
       <h2 id="studio-heading" class="subtitle">Try your hand at recreating C418's works</h2>
       <p class="studio-intro">
-        Listen to this brief excerpt inspired by <strong>Aria Math</strong>, then tap the grid below to recreate its rolling pan drum motif, warm ambient pad, and low bass anchor.
+        Listen to one of C418's most famous work (This one is my personal favorite :D), and try your hand at recreating it.
       </p>
 
       <div class="studio-card">
@@ -91,8 +89,114 @@
         </div>
       </div>
     </section>
+
+    <section class="content">
+      <p>
+        This style of music is precisely what made him so popular 
+        (especially among young folks playing Minecraft like me!)
+      </p>
+    </section>
+
+    <section class="sandbox-section" aria-labelledby="sandbox-heading">
+      <h2 id="sandbox-heading" class="subtitle">Make your own C418 soundtrack</h2>
+      <p class="studio-intro">
+        Here, you can play around with beats & notes to create your very own ambient soundtrack.
+      </p>
+
+      <div class="studio-card sandbox-card">
+        <div class="sandbox-top-bar">
+          <div class="mood-group" role="group" aria-label="Scale mood">
+            <span class="mini-label">Mood</span>
+            <div class="pill-group" id="mood-buttons">
+              <button type="button" class="pill-btn is-selected" data-mood="calm" aria-pressed="true">Calm</button>
+              <button type="button" class="pill-btn" data-mood="wistful" aria-pressed="false">Wistful</button>
+              <button type="button" class="pill-btn" data-mood="twilight" aria-pressed="false">Twilight</button>
+            </div>
+          </div>
+
+          <div class="mood-group" role="group" aria-label="Starter presets">
+            <span class="mini-label">Presets</span>
+            <div class="pill-group" id="preset-buttons">
+              <button type="button" class="pill-btn" data-preset="morning">Morning</button>
+              <button type="button" class="pill-btn" data-preset="rainy">Rainy Cave</button>
+              <button type="button" class="pill-btn" data-preset="drift">Drift</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="textures-panel" aria-label="Ambient background textures">
+          <div class="texture-card">
+            <div class="texture-head">
+              <button type="button" class="texture-toggle" id="tex-rain-btn" aria-pressed="false">
+                <span class="texture-dot" aria-hidden="true"></span>
+                <span>Soft Rain</span>
+              </button>
+            </div>
+            <input type="range" class="texture-slider" id="tex-rain-vol" min="0" max="100" value="45" aria-label="Soft Rain volume">
+          </div>
+
+          <div class="texture-card">
+            <div class="texture-head">
+              <button type="button" class="texture-toggle" id="tex-wind-btn" aria-pressed="false">
+                <span class="texture-dot" aria-hidden="true"></span>
+                <span>Forest Wind</span>
+              </button>
+            </div>
+            <input type="range" class="texture-slider" id="tex-wind-vol" min="0" max="100" value="40" aria-label="Forest Wind volume">
+          </div>
+
+          <div class="texture-card">
+            <div class="texture-head">
+              <button type="button" class="texture-toggle" id="tex-tape-btn" aria-pressed="false">
+                <span class="texture-dot" aria-hidden="true"></span>
+                <span>Tape Haze</span>
+              </button>
+            </div>
+            <input type="range" class="texture-slider" id="tex-tape-vol" min="0" max="100" value="35" aria-label="Tape Haze volume">
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="controls-left">
+            <button type="button" id="sb-play-btn" class="btn btn-accent" aria-pressed="false">
+              <span class="btn-icon" aria-hidden="true">&#9654;</span>
+              <span class="btn-text">Play</span>
+            </button>
+            <button type="button" id="sb-clear-btn" class="btn btn-ghost">Clear</button>
+            <label class="tempo-control" for="sb-tempo-slider">
+              <span>Tempo</span>
+              <input type="range" id="sb-tempo-slider" min="60" max="130" value="84">
+              <span class="tempo-value" id="sb-tempo-value">84</span>
+            </label>
+            <label class="tempo-control" for="sb-reverb-slider">
+              <span>Space</span>
+              <input type="range" id="sb-reverb-slider" min="0" max="100" value="72">
+              <span class="tempo-value" id="sb-reverb-value">72</span>
+            </label>
+          </div>
+          <div class="controls-right">
+            <button type="button" id="sb-random-btn" class="btn btn-outline">Inspire Me</button>
+          </div>
+        </div>
+
+        <div class="grid-scroll">
+          <div class="sequencer-grid sandbox-grid" id="sandbox-grid" role="group" aria-label="Ambient C418-style 16-step beat maker"></div>
+        </div>
+
+        <div class="studio-legend">
+          <div class="legend-items">
+            <span class="legend-item"><span class="swatch swatch-pan"></span>Felt Piano</span>
+            <span class="legend-item"><span class="swatch swatch-ochre"></span>Bell &amp; Strings</span>
+            <span class="legend-item"><span class="swatch swatch-pad"></span>Pad &amp; Drone</span>
+            <span class="legend-item"><span class="swatch swatch-bass"></span>Calming Beats</span>
+          </div>
+          <span class="legend-tip">Try a preset or tap Inspire Me to get started</span>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script src="app.js"></script>
+  <script src="ambient.js"></script>
 </body>
 </html>

@@ -464,6 +464,7 @@
   }
 
   function startUserPlayback() {
+    window.dispatchEvent(new CustomEvent("c418-studio-play", { detail: { source: "aria-math" } }));
     stopRefPlayback();
     ensureAudio();
 
@@ -503,6 +504,7 @@
   }
 
   function startRefPlayback() {
+    window.dispatchEvent(new CustomEvent("c418-studio-play", { detail: { source: "aria-math" } }));
     stopUserPlayback();
     const ctx = ensureAudio();
 
@@ -744,6 +746,13 @@
     event.preventDefault();
     if (isPlayingUser) stopUserPlayback();
     else startUserPlayback();
+  });
+
+  window.addEventListener("c418-studio-play", (event) => {
+    if (event.detail?.source !== "aria-math") {
+      if (isPlayingUser) stopUserPlayback();
+      if (isPlayingRef) stopRefPlayback();
+    }
   });
 
   buildGrid();
