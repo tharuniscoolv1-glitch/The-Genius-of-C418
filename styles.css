@@ -1,0 +1,118 @@
+:root {
+  --bg: #FAF6F1;
+  --surface: #F2EAE0;
+  --text: #1C1917;
+  --text-muted: #5C524A;
+  --accent: #D97757;
+  --accent-dark: #B85D40;
+  --border: #DFD3C5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.7;
+  min-height: 100vh;
+  padding: 4rem 1.5rem;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.hero {
+  text-align: center;
+}
+
+.title {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  background-color: var(--accent);
+  margin: 1rem auto 0;
+  border-radius: 2px;
+}
+
+.intro {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  max-width: 58ch;
+  margin: 0 auto;
+}
+
+.picture-slot {
+  width: 100%;
+}
+
+.picture-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--surface);
+  border: 2px dashed var(--accent);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+}
+
+.content {
+  font-size: 1.05rem;
+  color: var(--text);
+  max-width: 65ch;
+  margin: 0 auto;
+}
+
+.content p {
+  text-align: left;
+}
+
+/* Styling for when a real <img> is dropped into .picture-slot */
+.picture-slot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .page {
+    gap: 2rem;
+  }
+}
