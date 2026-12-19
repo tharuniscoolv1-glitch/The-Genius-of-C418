@@ -31,6 +31,68 @@
         contributing factor to his musical prowess.
       </p>
     </section>
+
+    <section class="studio-section" aria-labelledby="studio-heading">
+      <h2 id="studio-heading" class="subtitle">Try your hand at recreating C418's works</h2>
+      <p class="studio-intro">
+        Listen to this brief excerpt inspired by <strong>Aria Math</strong>, then tap the grid below to recreate its rolling pan drum motif, warm ambient pad, and low bass anchor.
+      </p>
+
+      <div class="studio-card">
+        <div class="reference-bar">
+          <div class="reference-info">
+            <span class="reference-eyebrow">Reference Excerpt &middot; E Minor</span>
+            <span class="reference-title" id="reference-status">Aria Math &mdash; Opening Motif (Synthesized)</span>
+          </div>
+          <div class="reference-actions">
+            <button type="button" id="ref-play-btn" class="btn btn-primary" aria-pressed="false">
+              <span class="btn-icon" aria-hidden="true">&#9654;</span>
+              <span class="btn-text">Listen to Excerpt</span>
+            </button>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="ref-progress"></div>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="controls-left">
+            <button type="button" id="play-btn" class="btn btn-accent" aria-pressed="false">
+              <span class="btn-icon" aria-hidden="true">&#9654;</span>
+              <span class="btn-text">Play</span>
+            </button>
+            <button type="button" id="clear-btn" class="btn btn-ghost">Clear</button>
+            <label class="tempo-control" for="tempo-slider">
+              <span>Tempo</span>
+              <input type="range" id="tempo-slider" min="80" max="180" value="136">
+              <span class="tempo-value" id="tempo-value">136</span>
+            </label>
+          </div>
+          <div class="controls-right">
+            <button type="button" id="hint-btn" class="btn btn-ghost" aria-pressed="false">Show Hints</button>
+            <button type="button" id="load-ref-btn" class="btn btn-ghost">Fill Answer</button>
+            <button type="button" id="check-btn" class="btn btn-outline">Check Match</button>
+          </div>
+        </div>
+
+        <div class="feedback-banner" id="feedback-banner" role="status" aria-live="polite" hidden></div>
+
+        <div class="grid-scroll">
+          <div class="sequencer-grid" id="sequencer-grid" role="group" aria-label="Aria Math 16-step music sequencer"></div>
+        </div>
+
+        <div class="studio-legend">
+          <div class="legend-items">
+            <span class="legend-item"><span class="swatch swatch-pan"></span>Pan Drum</span>
+            <span class="legend-item"><span class="swatch swatch-pad"></span>Ambient Pad</span>
+            <span class="legend-item"><span class="swatch swatch-bass"></span>Bass</span>
+          </div>
+          <span class="legend-tip">Click note labels to preview each sound</span>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
